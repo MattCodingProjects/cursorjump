@@ -2,8 +2,6 @@
 
 A personal software KVM written in Rust. A Windows PC shares its keyboard and mouse with a Mac over the local network, so the cursor moves off the PC's screen edge onto the Mac as if it were another monitor, and copy/paste works in both directions.
 
-Clean-room statement: this project is written from scratch using only public OS documentation and license-compatible crates. It contains no code from CursorHop or any other proprietary implementation.
-
 ## What it does
 
 - **Edge crossing**: pushing the cursor against the PC screen edge on the side the Mac sits (set in settings) moves control to the Mac at the matching position; it returns the same way.
